@@ -5,8 +5,8 @@ This repository is for the **Red Team** DevOps class project (`GitLab`). The goa
 
 ## Collaborators
 * **Marco Rodriguez (Release Manager)**
+* **Jeff Victorino (Developer 1)**
 * **Miles Shinsato**
-* **Jeff Victorino**
 * **Jordan Wrobel**
 * **Sue Sampson (Instructor)**
 
