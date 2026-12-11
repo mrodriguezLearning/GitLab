@@ -1,0 +1,13 @@
+/* Adding a few basic styles to the page, Shinsato, 12/11/26 */
+
+body {
+    background-color: #54A4BA;
+    font-family: calibri;
+}
+
+blockquote{
+    background-color: #B1D5E3;
+    border-left: 2px solid #B1E3D8;
+    padding : 20px;
+    font-style: italic;
+}
